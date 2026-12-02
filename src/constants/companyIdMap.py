@@ -321,6 +321,7 @@ companyIdMap = {
     "RAWA": 1202,
     "RBBD2088": 1590,
     "RBBD83": 1078,
+    "RBBD89": 1720,
     "RBBF40": 1574,
     "RBCL": 523,
     "RBCLPO": 564,
